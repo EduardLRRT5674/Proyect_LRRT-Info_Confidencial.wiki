@@ -37,3 +37,5 @@
 - Estado General: Muestra un Avance de Entregas (alrededor del 39.33%) y detalla las actividades completadas (12/30) y pendientes.
 - Entregables Finalizados (Ejemplos): Objetivos, BPMN, Técnicas de Información, Historias de Usuario (Scrum), Casos de Uso y Mockups, Implementación de la API REST (PostMan).
 - Entregables Pendientes (Ejemplos): Aplicación de modelo de calidad, Codificación al 100%, Plan de instalación/migración/capacitación, Manuales y Despliegue del aplicativo.
+
+Carpeta del 1er trimestre: https://drive.google.com/drive/folders/1KQD9SVgcoKY3XDZMXyIPjqC5LYqUOWRk?hl=es
