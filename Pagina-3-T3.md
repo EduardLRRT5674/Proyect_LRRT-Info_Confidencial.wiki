@@ -12,6 +12,6 @@ Integridad de datos | Alta, mediante llaves primarias, foráneas, restricciones 
 Casos de uso comunes | Sistemas financieros, ERPs, CRM, aplicaciones con relaciones complejas | Big Data, redes sociales, análisis en tiempo real, apps web
 Ejemplos | MySQL, PostgreSQL, Oracle, SQL Server | MongoDB, Cassandra, Redis, CouchDB, Neo4j
 
-</body></html><!--EndFragment-->
+<hr data-path-to-node="34" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="35" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Este resumen proporciona una visión completa de los componentes técnicos del proyecto LRRT Motors, utilizando la estructura de la base de datos relacional elegida.</p></body></html><!--EndFragment-->
 </body>
 </html>
