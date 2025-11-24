@@ -28,4 +28,4 @@ Fases Típicas: Análisis de requisitos, Diseño del sistema, Diseño del progra
 - Desglose de Costos Clave (Versión General): Recursos Humanos (Desarrollo, QA, PM): $28,000,000. Servicios Externos (Consultorías, outsourcing): $298,000,000 (El rubro más grande). Licencias y Software: $19,876,000 (Incluye React, Jira, MySQL, Azure, Tableau, etc.). Riesgos Financieros: Menciona riesgos comunes, de mercado, operativos y externos. Inversión (Ingresos): Se planifican ingresos por $790,000,000 (en una de las hojas de cálculo), provenientes de préstamos bancarios y tarjetas de crédito, principalmente.
 - Valor para la Wiki: Permite a los stakeholders (interesados) entender la viabilidad financiera del proyecto, el alcance de la inversión y la distribución de los recursos estimados.
 
-Carpeta del segundo trimestre: https://drive.google.com/drive/folders/1KKXVdzMfJYMZtn5f9LTxNGzbQxwNIM8E?hl=es
+Carpeta del 2do trimestre: https://drive.google.com/drive/folders/1KKXVdzMfJYMZtn5f9LTxNGzbQxwNIM8E?hl=es
