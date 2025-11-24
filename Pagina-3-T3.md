@@ -1,17 +1,11 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h2 style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">💾 Base de Datos</h2><p style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"></p><p data-path-to-node="6" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">El proyecto utilizaba un modelo de <b style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Base de Datos Relacional (SQL) pero ahora se use una base de datos Mongodb</b>.</p>
-Característica | Base de Datos Relacional (SQL) | Base de Datos No Relacional (NoSQL)
--- | -- | --
-Modelo de datos | Basado en tablas con filas y columnas | Basado en documentos, grafos, pares clave-valor o columnas
-Esquema | Esquema fijo (estructurado) | Esquema flexible (semi o no estructurado)
-Lenguaje de consulta | SQL (Structured Query Language) | Varía (e.g., consultas tipo JSON en MongoDB)
-Escalabilidad | Vertical (aumentar capacidad del servidor) | Horizontal (añadir más servidores)
-Consistencia (CAP) | Alta consistencia (modelo ACID) | Alta disponibilidad y partición (modelo BASE)
-Integridad de datos | Alta, mediante llaves primarias, foráneas, restricciones | Menor, más flexibilidad, menos restricciones formales
-Casos de uso comunes | Sistemas financieros, ERPs, CRM, aplicaciones con relaciones complejas | Big Data, redes sociales, análisis en tiempo real, apps web
-Ejemplos | MySQL, PostgreSQL, Oracle, SQL Server | MongoDB, Cassandra, Redis, CouchDB, Neo4j
+1. Decisión de Arquitectura de Base de Datos
+- El proyecto optó por utilizar una Base de Datos No Relacional, MongoDB. Esta decisión se fundamentó en la necesidad de un esquema flexible que permita una iteración rápida y el almacenamiento de documentos semi-estructurados. Se priorizó la alta disponibilidad y la Escalabilidad Horizontal, que son cruciales para un crecimiento masivo de usuarios y datos. El modelo de documentos nos permite manejar eficientemente las relaciones mediante anidamiento (embedding), optimizando la velocidad de lectura al obtener toda la información de un documento en una única consulta.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+2. Definición de Endpoints (API/Rutas)
+https://docs.google.com/spreadsheets/d/1aBAWpapqnhE8KOhbqg9rXekOGjPCbzOLhBB3XL2WaOE/edit?gid=1647885374#gid=1647885374
+
+3. Diccionarios y Plantillas de Datos (Modelos de BD)
+https://docs.google.com/spreadsheets/d/1AVgMW6l-1pXfBZjmKCQzeQGYJTnK_Vcn_LHgw1DJwFE/edit?gid=1464622995#gid=1464622995
+
+Carpeta del 3er trimestre: https://drive.google.com/drive/folders/1PapDVuC3iYb2KAEinOivZ5nOMV85Zz17?hl=es
+
