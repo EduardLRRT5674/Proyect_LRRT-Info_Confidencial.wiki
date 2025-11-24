@@ -12,6 +12,8 @@ Fases Típicas: Análisis de requisitos, Diseño del sistema, Diseño del progra
 - Estructuras Clave (Ejemplos): Vehiculo (con atributos como marca, modelo, precio, estado). Vendedor, Cliente, Administrador (clases de usuarios). Venta, Cotizacion, Contrato.
 - Valor para la Wiki: Ofrece una visión de alto nivel de cómo la información central del sistema (inventario, ventas, usuarios) se organiza e interactúa a nivel de código/base de datos.
 
+
+
 3.🌐 Deployment Diagram LRRT.PNG
 - Propósito: Muestra la arquitectura física del sistema, indicando dónde y cómo se ejecutan los componentes de software.
 - Nodos (Ejemplos de infraestructura): Servidor de Aplicación (donde se ejecuta el backend). Base de Datos (ej. MySQL o PostgreSQL). Navegador Web/Dispositivo Móvil (el cliente).
