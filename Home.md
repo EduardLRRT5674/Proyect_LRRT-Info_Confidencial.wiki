@@ -1,1 +1,8 @@
 Welcome to the Proyect_LRRT-Info_Confidencial wiki!
+
+Paginas:
+- Pagina 1: https://github.com/EduardLRRT5674/Proyect_LRRT-Info_Confidencial/wiki/Pagina-1-T1
+- Pagina 2: https://github.com/EduardLRRT5674/Proyect_LRRT-Info_Confidencial/wiki/Pagina-2-T2
+- Pagina 3: https://github.com/EduardLRRT5674/Proyect_LRRT-Info_Confidencial/wiki/Pagina-3-T3
+- Pagina 4: https://github.com/EduardLRRT5674/Proyect_LRRT-Info_Confidencial/wiki/Pagina-4-T4
+- Pagina 5: https://github.com/EduardLRRT5674/Proyect_LRRT-Info_Confidencial/wiki/Pagina-5-T5
