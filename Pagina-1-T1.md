@@ -2,7 +2,7 @@
 
 1. 📄 Resumen del Diagrama de Proceso de Negocio (BPD)
 Este BPD detalla el flujo de trabajo para la gestión de solicitudes de compra y venta de vehículos, involucrando principalmente a dos actores clave.
- (1) Roles y responsabilidades: https://docs.google.com/spreadsheets/d/1RPlJIs595CBaUFxqahOemB_grul4LI4Wrkq7wAKVKVU/edit?gid=210775760#gid=210775760
+ (1) Roles y responsabilidades: https://docs.google.com/spreadsheets/d/1RPlJIs595CBaUFxqahOemB_grul4LI4Wrkq7wAKVKVU/edit?gid=210775760#gid=210775760 
  (2) Flujo General y Decisión Principal:
      - El proceso inicia con la tarea Registrar solicitud por parte del Cliente (Inicio: 🟢).
      - El flujo se dirige a la decisión principal: Compra o venta.
