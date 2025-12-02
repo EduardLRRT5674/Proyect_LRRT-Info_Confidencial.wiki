@@ -15,3 +15,5 @@ Aunque NoSQL es menos fuerte en la consistencia ACID (necesaria para Comprar Veh
 
 Patrones Transaccionales: Usando características transaccionales disponibles en versiones modernas de NoSQL (ej. transacciones multi-documento en MongoDB) o patrones de diseño como el Patrón de Saga a nivel de aplicación para asegurar la integridad de las transacciones financieras y la actualización del inventario.
 Separación de Cargas: El sistema NoSQL se usaría principalmente para el Catálogo y CRM (Leads), que valoran la velocidad y la flexibilidad, mientras que una base de datos secundaria (si es necesaria) o el manejo de transacciones se delega a servicios externos de pago y contabilidad, manteniendo la integridad.
+
+https://docs.google.com/document/d/1CaKQG_-54BTu7Aa9hxvM9ShzlSDxVhZT/edit?usp=drive_link&ouid=102662235755700416865&rtpof=true&sd=true
