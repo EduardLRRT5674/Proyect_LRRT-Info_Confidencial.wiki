@@ -8,6 +8,7 @@ https://docs.google.com/document/d/1SDlUH8mW4eFRcXZw0s7JvH3hrF5to_-H/edit?usp=dr
 
 2. Presupuesto Anual SV.xlsx (Análisis de Componentes CSV)
 Las hojas de cálculo proporcionan la descomposición detallada de los costos.
+
 A. Resumen General y Resumen (General.csv, Resumen.csv)
 Estas secciones contienen las cifras de alto nivel y los totales consolidados.
 
